@@ -1,0 +1,181 @@
+/* ==========================================================================
+   Home Loans Component Styles (assets/css/home-loans.css)
+   ========================================================================== */
+
+.wb-home-loans-section {
+  padding: 24px 0;
+}
+
+.wb-home-loans-card {
+  padding: 32px 36px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 36px;
+  align-items: center;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F9FBFC 100%);
+  border: 1px solid var(--wb-border);
+}
+
+.wb-bank-partner-logos {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 0 20px;
+  flex-wrap: wrap;
+}
+
+.wb-bank-pill {
+  background: var(--wb-bg-light);
+  border: 1px solid var(--wb-border);
+  padding: 5px 12px;
+  border-radius: var(--wb-radius-sm);
+  font-size: 12px;
+  color: var(--wb-text);
+}
+
+.wb-bank-pill strong {
+  color: var(--wb-navy);
+}
+
+.wb-loan-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.wb-loan-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #FFFFFF;
+  padding: 10px 12px;
+  border-radius: var(--wb-radius-sm);
+  border: 1px solid var(--wb-border-light);
+}
+
+.wb-feature-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--wb-radius-full);
+  background: #ECFDF5;
+  color: #059669;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.wb-feature-text strong {
+  display: block;
+  font-size: 13px;
+  color: var(--wb-dark);
+}
+
+.wb-feature-text span {
+  font-size: 11px;
+  color: var(--wb-text-muted);
+}
+
+.wb-loan-calculator-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #F1F5F9;
+  padding: 12px 18px;
+  border-radius: var(--wb-radius-md);
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wb-calc-input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.wb-calc-label {
+  font-size: 11px;
+  color: var(--wb-text-muted);
+}
+
+.wb-calc-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--wb-dark);
+}
+
+.wb-calc-emi-highlight .wb-calc-emi-val {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--wb-primary);
+}
+
+/* Image Visual */
+.wb-loan-image-wrap {
+  position: relative;
+  border-radius: var(--wb-radius-md);
+  overflow: hidden;
+  height: 280px;
+  box-shadow: var(--wb-shadow-md);
+}
+
+.wb-loan-visual-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wb-loan-visual-badge {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  padding: 10px 16px;
+  border-radius: var(--wb-radius-md);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.wb-loan-visual-badge i {
+  font-size: 24px;
+  color: var(--wb-primary);
+}
+
+.wb-loan-visual-badge strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--wb-dark);
+}
+
+.wb-loan-visual-badge span {
+  font-size: 11px;
+  color: var(--wb-text-muted);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .wb-home-loans-card {
+    grid-template-columns: 1fr;
+  }
+  .wb-loan-image-wrap {
+    height: 200px;
+  }
+}
+
+@media (max-width: 640px) {
+  .wb-loan-highlights-grid {
+    grid-template-columns: 1fr;
+  }
+  .wb-loan-calculator-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .wb-loan-cta-btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+}

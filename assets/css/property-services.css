@@ -1,0 +1,114 @@
+/* ==========================================================================
+   Property Services Component Styles (assets/css/property-services.css)
+   ========================================================================== */
+
+.wb-services-section {
+  background-color: #FFFFFF;
+}
+
+.wb-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.wb-service-card {
+  padding: 22px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: var(--wb-transition);
+}
+
+.wb-service-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--wb-primary);
+}
+
+.wb-service-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--wb-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.wb-serv-loan {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.wb-serv-interior {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.wb-serv-packers {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.wb-serv-legal {
+  background: #FDF2F8;
+  color: #DB2777;
+}
+
+.wb-serv-val {
+  background: #F5F3FF;
+  color: #7C3AED;
+}
+
+.wb-serv-vastu {
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.wb-service-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.wb-service-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  margin-bottom: 4px;
+}
+
+.wb-service-desc {
+  font-size: 12px;
+  color: var(--wb-text-muted);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.wb-service-cta {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--wb-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: auto;
+}
+
+.wb-service-card:hover .wb-service-cta {
+  text-decoration: underline;
+  transform: translateX(3px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .wb-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .wb-services-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Quick Promo Banners Styles (assets/css/quick-promo-banners.css)
+   ========================================================================== */
+
+.wb-quick-promo-section {
+  padding: 16px 0 24px;
+}
+
+.wb-promo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.wb-promo-card {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: var(--wb-shadow-xs);
+  transition: var(--wb-transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.wb-promo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--wb-shadow-md);
+  border-color: #CBD5E1;
+}
+
+.wb-promo-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--wb-radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.wb-promo-owner .wb-promo-icon-circle {
+  background: #EFF6FF;
+  color: #2563EB;
+}
+
+.wb-promo-post .wb-promo-icon-circle {
+  background: var(--wb-primary-light);
+  color: var(--wb-primary);
+}
+
+.wb-promo-prime .wb-promo-icon-circle {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.wb-promo-loan .wb-promo-icon-circle {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.wb-promo-content {
+  flex: 1;
+}
+
+.wb-promo-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 2px;
+  color: #2563EB;
+}
+
+.wb-badge-free-text {
+  color: var(--wb-primary);
+}
+
+.wb-badge-prime-text {
+  color: #D97706;
+}
+
+.wb-badge-rate-text {
+  color: #059669;
+}
+
+.wb-promo-content h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  line-height: 1.3;
+}
+
+.wb-promo-content p {
+  font-size: 11px;
+  color: var(--wb-text-muted);
+  margin-top: 3px;
+  line-height: 1.4;
+}
+
+.wb-promo-arrow {
+  color: var(--wb-text-light);
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+
+.wb-promo-card:hover .wb-promo-arrow {
+  color: var(--wb-primary);
+  transform: translateX(4px);
+}
+
+.wb-promo-action-btn {
+  background: var(--wb-primary);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: var(--wb-radius-sm);
+  white-space: nowrap;
+  transition: var(--wb-transition);
+}
+
+.wb-promo-action-btn:hover {
+  background: var(--wb-primary-hover);
+  box-shadow: 0 2px 8px rgba(216, 35, 42, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .wb-promo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .wb-promo-grid {
+    grid-template-columns: 1fr;
+  }
+}

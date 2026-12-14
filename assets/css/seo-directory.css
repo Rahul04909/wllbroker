@@ -1,0 +1,141 @@
+/* ==========================================================================
+   SEO Directory Component Styles (assets/css/seo-directory.css)
+   ========================================================================== */
+
+.wb-directory-section {
+  padding: 30px 0;
+  background-color: var(--wb-bg-soft);
+}
+
+.wb-directory-card {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 28px 32px;
+  box-shadow: var(--wb-shadow-xs);
+}
+
+.wb-directory-tabs-header {
+  border-bottom: 2px solid var(--wb-border-light);
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+}
+
+.wb-directory-main-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  margin-bottom: 14px;
+}
+
+.wb-directory-tabs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wb-dir-tab {
+  background: var(--wb-bg-light);
+  border: 1px solid var(--wb-border);
+  color: var(--wb-text-muted);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: var(--wb-radius-full);
+  cursor: pointer;
+  transition: var(--wb-transition);
+}
+
+.wb-dir-tab:hover {
+  border-color: var(--wb-primary);
+  color: var(--wb-primary);
+}
+
+.wb-dir-tab.active {
+  background: var(--wb-primary);
+  color: #FFFFFF;
+  border-color: var(--wb-primary);
+  box-shadow: 0 2px 8px rgba(216, 35, 42, 0.25);
+}
+
+/* Pane contents */
+.wb-dir-pane {
+  display: none;
+  animation: wbFadeSlide 0.25s ease forwards;
+}
+
+.wb-dir-pane.active {
+  display: block;
+}
+
+.wb-dir-cols-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin-bottom: 32px;
+}
+
+.wb-dir-col h5 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  margin-bottom: 12px;
+  border-left: 3px solid var(--wb-primary);
+  padding-left: 8px;
+}
+
+.wb-dir-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wb-dir-col a {
+  font-size: 12px;
+  color: var(--wb-text-muted);
+  transition: var(--wb-transition);
+  display: inline-block;
+}
+
+.wb-dir-col a:hover {
+  color: var(--wb-primary);
+  transform: translateX(3px);
+}
+
+/* SEO Description Block */
+.wb-seo-text-block {
+  border-top: 1px solid var(--wb-border-light);
+  padding-top: 24px;
+  margin-top: 10px;
+}
+
+.wb-seo-text-block h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  margin-bottom: 8px;
+}
+
+.wb-seo-text-block p {
+  font-size: 12px;
+  color: var(--wb-text-muted);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .wb-dir-cols-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .wb-dir-cols-grid {
+    grid-template-columns: 1fr;
+  }
+  .wb-directory-card {
+    padding: 20px;
+  }
+}

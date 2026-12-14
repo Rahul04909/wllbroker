@@ -1,0 +1,113 @@
+/* ==========================================================================
+   Campaign Banners Component Styles (assets/css/campaign-banners.css)
+   ========================================================================== */
+
+.wb-campaign-section {
+  padding: 16px 0 24px;
+}
+
+.wb-campaign-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.wb-campaign-card {
+  border-radius: var(--wb-radius-lg);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--wb-shadow-sm);
+  transition: var(--wb-transition);
+}
+
+.wb-campaign-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--wb-shadow-md);
+}
+
+.wb-camp-festive {
+  background: linear-gradient(135deg, #FFF1F2 0%, #FFE4E6 100%);
+  border: 1px solid #FECDD3;
+}
+
+.wb-camp-rental {
+  background: linear-gradient(135deg, #F0FDF4 0%, #DCFCE7 100%);
+  border: 1px solid #BBF7D0;
+}
+
+.wb-camp-content {
+  flex: 1;
+}
+
+.wb-camp-pill {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--wb-primary);
+  background: rgba(216, 35, 42, 0.1);
+  padding: 3px 8px;
+  border-radius: var(--wb-radius-full);
+  display: inline-block;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.wb-pill-blue {
+  color: #15803D;
+  background: rgba(21, 128, 61, 0.12);
+}
+
+.wb-camp-content h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--wb-dark);
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.wb-camp-content h3 span {
+  color: var(--wb-primary);
+}
+
+.wb-camp-rental h3 span {
+  color: #15803D;
+}
+
+.wb-camp-content p {
+  font-size: 12px;
+  color: #475569;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.wb-camp-badge-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.wb-camp-festive .wb-camp-badge-icon {
+  color: var(--wb-primary);
+}
+
+.wb-camp-rental .wb-camp-badge-icon {
+  color: #15803D;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .wb-campaign-grid {
+    grid-template-columns: 1fr;
+  }
+}

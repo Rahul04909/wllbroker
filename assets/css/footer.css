@@ -1,0 +1,264 @@
+/* ==========================================================================
+   Footer Component Styles (assets/css/footer.css)
+   ========================================================================== */
+
+.wb-footer-wrapper {
+  background-color: #171B26;
+  color: #A0AEC0;
+  font-size: 13px;
+  margin-top: 40px;
+  border-top: 3px solid var(--wb-primary);
+}
+
+/* Top Section */
+.wb-footer-top {
+  padding: 40px 0 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.wb-footer-top-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.wb-footer-logo-wrap {
+  display: inline-block;
+  background: #FFFFFF;
+  padding: 6px 14px;
+  border-radius: var(--wb-radius-sm);
+  margin-bottom: 16px;
+}
+
+.wb-footer-logo {
+  height: 34px;
+  width: auto;
+  object-fit: contain;
+}
+
+.wb-footer-desc {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #94A3B8;
+  max-width: 580px;
+  margin-bottom: 20px;
+}
+
+.wb-social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wb-social-links a {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--wb-radius-full);
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: var(--wb-transition);
+}
+
+.wb-social-links a:hover {
+  background: var(--wb-primary);
+  transform: translateY(-2px);
+}
+
+/* App Promo Card */
+.wb-footer-app-promo {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--wb-radius-lg);
+  padding: 24px;
+}
+
+.wb-app-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--wb-gold);
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.wb-footer-app-promo h5 {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.wb-footer-app-promo p {
+  font-size: 12px;
+  color: #94A3B8;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.wb-app-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wb-store-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #000000;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 8px 14px;
+  border-radius: var(--wb-radius-md);
+  transition: var(--wb-transition);
+}
+
+.wb-store-btn:hover {
+  border-color: #FFFFFF;
+  background: #111111;
+  transform: translateY(-2px);
+}
+
+.wb-store-btn i {
+  font-size: 22px;
+}
+
+.wb-store-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.wb-store-text span {
+  font-size: 9px;
+  color: #94A3B8;
+  letter-spacing: 0.5px;
+}
+
+.wb-store-text strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Links Section */
+.wb-footer-links-section {
+  padding: 40px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.wb-footer-links-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.wb-footer-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 16px;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.wb-footer-heading::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background: var(--wb-primary);
+}
+
+.wb-footer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wb-footer-list a {
+  color: #94A3B8;
+  transition: var(--wb-transition);
+  display: inline-block;
+}
+
+.wb-footer-list a:hover {
+  color: #FFFFFF;
+  transform: translateX(3px);
+}
+
+.wb-hiring-pill {
+  background: #10B981;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: var(--wb-radius-full);
+  margin-left: 6px;
+}
+
+/* Bottom Bar */
+.wb-footer-bottom {
+  padding: 24px 0 32px;
+  background: #10131B;
+}
+
+.wb-disclaimer-box {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 14px 18px;
+  border-radius: var(--wb-radius-sm);
+  margin-bottom: 20px;
+}
+
+.wb-disclaimer-box p {
+  font-size: 11px;
+  color: #64748B;
+  line-height: 1.6;
+}
+
+.wb-disclaimer-box strong {
+  color: #94A3B8;
+}
+
+.wb-copyright-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #64748B;
+}
+
+.wb-rera-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #10B981;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .wb-footer-top-grid {
+    grid-template-columns: 1fr;
+  }
+  .wb-footer-links-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .wb-footer-links-grid {
+    grid-template-columns: 1fr;
+  }
+  .wb-copyright-row {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}

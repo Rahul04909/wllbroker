@@ -1,0 +1,877 @@
+/* ==========================================================================
+   Property Details Page Styles (assets/css/property-detail.css)
+   ========================================================================== */
+
+.wb-detail-body {
+  background-color: #F8F9FA;
+  padding: 20px 0 50px;
+}
+
+/* Breadcrumb & Tools Bar */
+.wb-detail-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.wb-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--wb-text-muted);
+}
+
+.wb-breadcrumbs a {
+  color: var(--wb-text-muted);
+}
+
+.wb-breadcrumbs a:hover {
+  color: var(--wb-primary);
+  text-decoration: underline;
+}
+
+.wb-breadcrumb-sep {
+  font-size: 10px;
+  color: var(--wb-text-light);
+}
+
+.wb-breadcrumbs .current {
+  color: var(--wb-dark);
+  font-weight: 600;
+}
+
+.wb-detail-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wb-tool-btn {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  color: var(--wb-text);
+  padding: 6px 12px;
+  border-radius: var(--wb-radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: var(--wb-transition);
+}
+
+.wb-tool-btn:hover {
+  background: var(--wb-bg-light);
+  border-color: #CBD5E1;
+  color: var(--wb-primary);
+}
+
+.wb-tool-btn.active {
+  color: var(--wb-primary);
+  background: var(--wb-primary-light);
+  border-color: var(--wb-primary);
+}
+
+/* Property Header / Summary Card */
+.wb-prop-header-card {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 24px 28px;
+  box-shadow: var(--wb-shadow-xs);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.wb-prop-header-left {
+  flex: 1.5;
+}
+
+.wb-prop-tags-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.wb-prop-h1 {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--wb-dark);
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.wb-prop-location-sub {
+  font-size: 13px;
+  color: var(--wb-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wb-prop-location-sub i {
+  color: var(--wb-primary);
+}
+
+.wb-prop-header-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.wb-prop-price-big {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--wb-primary);
+  line-height: 1;
+}
+
+.wb-prop-price-sqft {
+  font-size: 13px;
+  color: var(--wb-text-muted);
+  margin-top: 4px;
+}
+
+.wb-prop-emi-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ECFDF5;
+  color: #059669;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--wb-radius-full);
+  margin-top: 8px;
+  border: 1px solid #A7F3D0;
+}
+
+/* Gallery Mosaic Section */
+.wb-detail-gallery {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 12px;
+  height: 420px;
+  margin-bottom: 24px;
+  border-radius: var(--wb-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--wb-shadow-sm);
+}
+
+.wb-gallery-hero {
+  position: relative;
+  height: 100%;
+  background-color: #E2E8F0;
+}
+
+.wb-gallery-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.wb-gallery-hero:hover img {
+  transform: scale(1.02);
+}
+
+.wb-gallery-overlay-badges {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+
+.wb-gallery-badge-btn {
+  background: rgba(0, 0, 0, 0.75);
+  color: #FFFFFF;
+  padding: 6px 14px;
+  border-radius: var(--wb-radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  transition: var(--wb-transition);
+}
+
+.wb-gallery-badge-btn:hover {
+  background: var(--wb-primary);
+}
+
+.wb-gallery-grid-thumb {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 12px;
+  height: 100%;
+}
+
+.wb-thumb-item {
+  position: relative;
+  overflow: hidden;
+  background-color: #E2E8F0;
+  cursor: pointer;
+}
+
+.wb-thumb-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.wb-thumb-item:hover img {
+  transform: scale(1.05);
+}
+
+.wb-thumb-caption {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background: rgba(0, 0, 0, 0.65);
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: var(--wb-radius-sm);
+}
+
+/* Key Snapshot Facts Bar */
+.wb-key-facts-bar {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 18px 24px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+  box-shadow: var(--wb-shadow-xs);
+}
+
+.wb-fact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-right: 1px solid var(--wb-border-light);
+  padding-right: 12px;
+}
+
+.wb-fact-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.wb-fact-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--wb-radius-md);
+  background: var(--wb-bg-light);
+  color: var(--wb-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.wb-fact-text span {
+  display: block;
+  font-size: 11px;
+  color: var(--wb-text-muted);
+}
+
+.wb-fact-text strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--wb-dark);
+}
+
+/* Two-Column Content Layout */
+.wb-detail-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* Left Content Stack */
+.wb-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.wb-detail-card {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 24px 28px;
+  box-shadow: var(--wb-shadow-xs);
+}
+
+.wb-card-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--wb-border-light);
+  padding-bottom: 12px;
+}
+
+.wb-card-heading span {
+  color: var(--wb-primary);
+}
+
+/* Floor Plan Section */
+.wb-floor-plan-box {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.wb-floor-plan-visual {
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-md);
+  overflow: hidden;
+  background: #F8FAFC;
+  padding: 12px;
+  text-align: center;
+}
+
+.wb-floor-plan-img {
+  width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+}
+
+.wb-floor-specs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wb-floor-spec-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  border-bottom: 1px dashed var(--wb-border-light);
+  padding-bottom: 8px;
+}
+
+.wb-floor-spec-row span {
+  color: var(--wb-text-muted);
+}
+
+.wb-floor-spec-row strong {
+  color: var(--wb-dark);
+}
+
+/* Property Description Prose */
+.wb-desc-prose {
+  font-size: 13px;
+  color: var(--wb-text);
+  line-height: 1.7;
+}
+
+.wb-desc-prose p {
+  margin-bottom: 12px;
+}
+
+.wb-desc-highlights {
+  margin-top: 14px;
+  background: var(--wb-bg-light);
+  border: 1px solid var(--wb-border-light);
+  border-radius: var(--wb-radius-md);
+  padding: 16px;
+}
+
+.wb-desc-highlights h6 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--wb-navy);
+  margin-bottom: 8px;
+}
+
+.wb-desc-highlights ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.wb-desc-highlights li {
+  font-size: 12px;
+  color: var(--wb-text);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wb-desc-highlights li i {
+  color: #10B981;
+  font-size: 12px;
+}
+
+/* Amenities Grid */
+.wb-amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.wb-amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--wb-bg-light);
+  border: 1px solid var(--wb-border-light);
+  padding: 12px 14px;
+  border-radius: var(--wb-radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--wb-dark);
+}
+
+.wb-amenity-item i {
+  color: var(--wb-primary);
+  font-size: 16px;
+}
+
+/* Furnishing & Specifications */
+.wb-specs-table-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.wb-specs-col {
+  background: var(--wb-bg-light);
+  border: 1px solid var(--wb-border-light);
+  border-radius: var(--wb-radius-md);
+  padding: 16px;
+}
+
+.wb-specs-col h6 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--wb-navy);
+  margin-bottom: 10px;
+}
+
+.wb-specs-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--wb-border-light);
+}
+
+.wb-specs-item:last-child {
+  border-bottom: none;
+}
+
+.wb-specs-item span {
+  color: var(--wb-text-muted);
+}
+
+.wb-specs-item strong {
+  color: var(--wb-dark);
+}
+
+/* Detail EMI Calculator Widget */
+.wb-emi-widget {
+  background: linear-gradient(135deg, #F9FBFC 0%, #FFFFFF 100%);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-md);
+  padding: 20px;
+}
+
+.wb-emi-slider-group {
+  margin-bottom: 16px;
+}
+
+.wb-slider-label-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.wb-slider-label-row strong {
+  color: var(--wb-primary);
+}
+
+.wb-range-input {
+  width: 100%;
+  accent-color: var(--wb-primary);
+  height: 6px;
+}
+
+.wb-emi-result-box {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-md);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.wb-emi-val-big strong {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--wb-primary);
+  display: block;
+}
+
+.wb-emi-val-big span {
+  font-size: 11px;
+  color: var(--wb-text-muted);
+}
+
+/* Locality & Commute Distances */
+.wb-locality-scores {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.wb-score-pill {
+  background: var(--wb-bg-light);
+  border: 1px solid var(--wb-border-light);
+  padding: 12px;
+  border-radius: var(--wb-radius-md);
+  text-align: center;
+}
+
+.wb-score-pill strong {
+  display: block;
+  font-size: 16px;
+  color: #10B981;
+}
+
+.wb-score-pill span {
+  font-size: 11px;
+  color: var(--wb-text-muted);
+}
+
+.wb-landmarks-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.wb-landmark-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--wb-text);
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  padding: 10px 14px;
+  border-radius: var(--wb-radius-sm);
+}
+
+.wb-landmark-item i {
+  color: var(--wb-primary);
+}
+
+/* Sticky Right Sidebar */
+.wb-detail-sidebar {
+  position: sticky;
+  top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Owner Contact Card */
+.wb-owner-contact-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 24px;
+  box-shadow: var(--wb-shadow-md);
+}
+
+.wb-owner-profile-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--wb-border-light);
+}
+
+.wb-owner-avatar-lg {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--wb-radius-full);
+  object-fit: cover;
+  border: 2px solid var(--wb-border);
+}
+
+.wb-owner-name-meta h5 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--wb-dark);
+}
+
+.wb-owner-role-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #2563EB;
+  background: #EFF6FF;
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-top: 2px;
+}
+
+.wb-owner-response-time {
+  font-size: 11px;
+  color: #10B981;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.wb-sidebar-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.wb-btn-view-phone {
+  background: var(--wb-primary);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px;
+  border-radius: var(--wb-radius-md);
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: var(--wb-transition);
+}
+
+.wb-btn-view-phone:hover {
+  background: var(--wb-primary-hover);
+  box-shadow: 0 4px 12px rgba(216, 35, 42, 0.3);
+}
+
+.wb-btn-whatsapp-chat {
+  background: #25D366;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px;
+  border-radius: var(--wb-radius-md);
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: var(--wb-transition);
+}
+
+.wb-btn-whatsapp-chat:hover {
+  background: #1EBE5D;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
+
+/* Quick Lead Form in Sidebar */
+.wb-sidebar-lead-form {
+  border-top: 1px solid var(--wb-border-light);
+  padding-top: 16px;
+}
+
+.wb-lead-form-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--wb-text-muted);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.wb-form-input {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-sm);
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.wb-form-input:focus {
+  border-color: var(--wb-primary);
+}
+
+.wb-form-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--wb-text-muted);
+  margin-bottom: 12px;
+}
+
+.wb-form-checkbox input {
+  margin-top: 2px;
+}
+
+.wb-btn-lead-submit {
+  width: 100%;
+  background: var(--wb-navy);
+  color: #FFFFFF;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: var(--wb-radius-sm);
+  font-size: 13px;
+  cursor: pointer;
+  transition: var(--wb-transition);
+}
+
+.wb-btn-lead-submit:hover {
+  background: var(--wb-navy-hover);
+}
+
+/* Pre-Approved Loan Offer Box */
+.wb-sidebar-loan-box {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: var(--wb-radius-lg);
+  padding: 20px;
+}
+
+.wb-loan-box-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #B45309;
+  margin-bottom: 6px;
+}
+
+.wb-sidebar-loan-box h5 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  margin-bottom: 4px;
+}
+
+.wb-sidebar-loan-box p {
+  font-size: 11px;
+  color: #78350F;
+  margin-bottom: 12px;
+}
+
+/* Safety Card */
+.wb-safety-card {
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius-lg);
+  padding: 18px 20px;
+  font-size: 11px;
+  color: var(--wb-text-muted);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.wb-safety-card i {
+  color: #10B981;
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.wb-safety-card strong {
+  color: var(--wb-dark);
+  display: block;
+  margin-bottom: 3px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .wb-detail-layout {
+    grid-template-columns: 1fr;
+  }
+  .wb-key-facts-bar {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .wb-detail-gallery {
+    height: 340px;
+  }
+}
+
+@media (max-width: 640px) {
+  .wb-prop-header-card {
+    flex-direction: column;
+  }
+  .wb-prop-header-right {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .wb-detail-gallery {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .wb-gallery-grid-thumb {
+    display: none;
+  }
+  .wb-gallery-hero {
+    height: 240px;
+  }
+  .wb-key-facts-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+  .wb-amenities-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .wb-floor-plan-box {
+    grid-template-columns: 1fr;
+  }
+  .wb-specs-table-grid {
+    grid-template-columns: 1fr;
+  }
+  .wb-landmarks-list {
+    grid-template-columns: 1fr;
+  }
+}

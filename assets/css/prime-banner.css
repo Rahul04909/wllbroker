@@ -1,0 +1,182 @@
+/* ==========================================================================
+   WellBroker Prime Banner Styles (assets/css/prime-banner.css)
+   ========================================================================== */
+
+.wb-prime-section {
+  padding: 24px 0;
+}
+
+.wb-prime-card {
+  background: linear-gradient(135deg, #FFF8E7 0%, #FFF0D4 50%, #FFE5C4 100%);
+  border: 1.5px solid #F6D39B;
+  border-radius: var(--wb-radius-lg);
+  padding: 36px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  box-shadow: 0 8px 24px rgba(245, 166, 35, 0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.wb-prime-card::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(245, 166, 35, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.wb-prime-left {
+  flex: 1.5;
+}
+
+.wb-prime-badge-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.wb-prime-tag {
+  background: #B45309;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: var(--wb-radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: 0.5px;
+}
+
+.wb-prime-status {
+  font-size: 12px;
+  color: #92400E;
+  font-weight: 600;
+}
+
+.wb-prime-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #451A03;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.wb-prime-desc {
+  font-size: 13px;
+  color: #78350F;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  max-width: 620px;
+}
+
+.wb-prime-perks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wb-prime-perk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #451A03;
+}
+
+.wb-prime-perk i {
+  color: #059669;
+  font-size: 15px;
+}
+
+/* Right Offer Box */
+.wb-prime-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.wb-prime-offer-box {
+  background: #FFFFFF;
+  border: 1px solid #FCD34D;
+  border-radius: var(--wb-radius-md);
+  padding: 24px;
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.wb-offer-badge {
+  display: inline-block;
+  background: #FEF3C7;
+  color: #B45309;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: var(--wb-radius-full);
+  margin-bottom: 12px;
+}
+
+.wb-prime-price-display {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.wb-old-price {
+  font-size: 15px;
+  text-decoration: line-through;
+  color: #9CA3AF;
+}
+
+.wb-cur-price {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--wb-dark);
+}
+
+.wb-price-period {
+  font-size: 12px;
+  color: var(--wb-text-muted);
+}
+
+.wb-prime-guarantee {
+  font-size: 11px;
+  color: #059669;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.wb-prime-cta {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .wb-prime-card {
+    flex-direction: column;
+    padding: 24px;
+  }
+  .wb-prime-right {
+    width: 100%;
+    justify-content: center;
+  }
+  .wb-prime-offer-box {
+    max-width: 100%;
+  }
+}

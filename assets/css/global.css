@@ -1,0 +1,397 @@
+/* ==========================================================================
+   WellBroker Global Design System & Variables
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Brand Colors */
+  --wb-primary: #D8232A;
+  --wb-primary-hover: #b81b21;
+  --wb-primary-light: #FDE8E9;
+  
+  --wb-navy: #043365;
+  --wb-navy-hover: #032549;
+  --wb-navy-light: #EBF1F7;
+  
+  --wb-teal: #09A194;
+  --wb-teal-hover: #078277;
+  --wb-teal-light: #E6F7F5;
+
+  --wb-gold: #F5A623;
+  --wb-gold-light: #FFF8E6;
+  
+  /* Neutral Palette */
+  --wb-dark: #1E2229;
+  --wb-text: #303030;
+  --wb-text-muted: #666666;
+  --wb-text-light: #8E95A5;
+  --wb-border: #E8ECEF;
+  --wb-border-light: #F1F3F5;
+  --wb-bg: #FFFFFF;
+  --wb-bg-light: #F8F9FB;
+  --wb-bg-soft: #F4F6F9;
+  
+  /* State Colors */
+  --wb-success: #10B981;
+  --wb-success-light: #E7F9F3;
+  --wb-warning: #F59E0B;
+  --wb-info: #0284C7;
+
+  /* Typography */
+  --wb-font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Dimensions & Spacing */
+  --wb-container-max: 1240px;
+  --wb-radius-sm: 4px;
+  --wb-radius-md: 8px;
+  --wb-radius-lg: 12px;
+  --wb-radius-full: 9999px;
+  
+  /* Shadows */
+  --wb-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --wb-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --wb-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --wb-shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.12);
+  --wb-shadow-hover: 0 12px 32px rgba(0, 0, 0, 0.15);
+
+  /* Transitions */
+  --wb-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--wb-font-main);
+  color: var(--wb-text);
+  background-color: var(--wb-bg-soft);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--wb-transition);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  border: none;
+}
+
+/* Layout Container */
+.wb-container {
+  width: 100%;
+  max-width: var(--wb-container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Section Header Structure */
+.wb-section {
+  padding: 32px 0;
+}
+
+.wb-section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.wb-section-title-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.wb-section-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--wb-primary);
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.wb-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--wb-dark);
+  line-height: 1.25;
+}
+
+.wb-section-title span {
+  color: var(--wb-primary);
+}
+
+.wb-section-subtitle {
+  font-size: 13px;
+  color: var(--wb-text-muted);
+  margin-top: 4px;
+}
+
+.wb-view-all-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--wb-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 2px;
+}
+
+.wb-view-all-link:hover {
+  text-decoration: underline;
+  transform: translateX(3px);
+}
+
+/* Navigation arrows for sliders */
+.wb-slider-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wb-slider-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--wb-radius-full);
+  background: #FFFFFF;
+  border: 1px solid var(--wb-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--wb-text);
+  box-shadow: var(--wb-shadow-xs);
+  transition: var(--wb-transition);
+}
+
+.wb-slider-btn:hover {
+  background: var(--wb-primary);
+  color: #FFFFFF;
+  border-color: var(--wb-primary);
+  box-shadow: var(--wb-shadow-sm);
+}
+
+/* Horizontal Scroll Container */
+.wb-cards-slider {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 12px;
+  padding-top: 4px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #D1D5DB transparent;
+}
+
+.wb-cards-slider::-webkit-scrollbar {
+  height: 6px;
+}
+
+.wb-cards-slider::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.wb-cards-slider::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 10px;
+}
+
+.wb-cards-slider::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+/* Grid Layout Utilities */
+.wb-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.wb-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.wb-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Common Card Style */
+.wb-card {
+  background: #FFFFFF;
+  border-radius: var(--wb-radius-md);
+  border: 1px solid var(--wb-border);
+  box-shadow: var(--wb-shadow-xs);
+  transition: var(--wb-transition);
+  overflow: hidden;
+  position: relative;
+}
+
+.wb-card:hover {
+  box-shadow: var(--wb-shadow-md);
+  border-color: #D1D5DB;
+  transform: translateY(-3px);
+}
+
+/* Common Badges */
+.wb-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: var(--wb-radius-sm);
+}
+
+.wb-tag-verified {
+  background: #ECFDF5;
+  color: #059669;
+  border: 1px solid #A7F3D0;
+}
+
+.wb-tag-featured {
+  background: #FEF3C7;
+  color: #D97706;
+  border: 1px solid #FDE68A;
+}
+
+.wb-tag-owner {
+  background: #EFF6FF;
+  color: #2563EB;
+  border: 1px solid #BFDBFE;
+}
+
+.wb-tag-rera {
+  background: #F0FDF4;
+  color: #16A34A;
+  border: 1px solid #BBF7D0;
+}
+
+.wb-tag-exclusive {
+  background: #FDF2F8;
+  color: #DB2777;
+  border: 1px solid #FBCFE8;
+}
+
+/* Button Utilities */
+.wb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: var(--wb-radius-md);
+  cursor: pointer;
+  transition: var(--wb-transition);
+  white-space: nowrap;
+}
+
+.wb-btn-primary {
+  background: var(--wb-primary);
+  color: #FFFFFF;
+}
+
+.wb-btn-primary:hover {
+  background: var(--wb-primary-hover);
+  box-shadow: 0 4px 12px rgba(216, 35, 42, 0.3);
+}
+
+.wb-btn-secondary {
+  background: var(--wb-navy);
+  color: #FFFFFF;
+}
+
+.wb-btn-secondary:hover {
+  background: var(--wb-navy-hover);
+  box-shadow: 0 4px 12px rgba(4, 51, 101, 0.3);
+}
+
+.wb-btn-outline {
+  background: #FFFFFF;
+  color: var(--wb-primary);
+  border: 1px solid var(--wb-primary);
+}
+
+.wb-btn-outline:hover {
+  background: var(--wb-primary-light);
+}
+
+.wb-btn-outline-navy {
+  background: #FFFFFF;
+  color: var(--wb-navy);
+  border: 1px solid var(--wb-navy);
+}
+
+.wb-btn-outline-navy:hover {
+  background: var(--wb-navy-light);
+}
+
+.wb-btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.wb-btn-lg {
+  padding: 14px 24px;
+  font-size: 15px;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 1024px) {
+  .wb-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .wb-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .wb-grid-4, .wb-grid-3, .wb-grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .wb-section {
+    padding: 24px 0;
+  }
+  .wb-section-title {
+    font-size: 18px;
+  }
+}
