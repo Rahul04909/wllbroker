@@ -2,7 +2,7 @@
 Options -Indexes
 
 # Block direct HTTP access to sensitive files
-<FilesMatch "^\.(env|htaccess|git)|^composer\.(json|lock)$">
+<FilesMatch "^\.(env|htaccess|git)|^composer\.(json|lock)$|\.sql$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>
@@ -12,10 +12,9 @@ Options -Indexes
     </IfModule>
 </FilesMatch>
 
-# Block direct HTTP access to SQL dumps
+# Block direct HTTP access to vendor and includes directories
 <IfModule mod_rewrite.c>
     RewriteEngine On
-    RewriteRule ^sql(/|$) - [F,L]
     RewriteRule ^vendor(/|$) - [F,L]
     RewriteRule ^includes(/|$) - [F,L]
 </IfModule>
