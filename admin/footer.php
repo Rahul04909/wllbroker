@@ -7,9 +7,9 @@
 
         <footer class="main-footer">
             <div class="float-right d-none d-sm-inline">
-                Admin Panel Designed By <strong><a target="_blank" href="https://www.prayagcomputer.in">Rahul Dhiman / +91-8059982049</a></strong>
+                Powered by <strong>Mineib</strong>
             </div>
-            <strong> &copy;<?php echo date('Y'); ?></strong> All rights reserved.
+            <strong>Copyright &copy; <?php echo date('Y'); ?> Mineib.</strong> All rights reserved.
         </footer>
 
         <form id="adminLogoutForm" method="POST" action="logout.php" style="display: none;">

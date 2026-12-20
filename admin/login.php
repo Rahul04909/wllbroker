@@ -82,8 +82,11 @@ $csrfToken = getCsrfToken();
             gap: 8px;
         }
         .login-logo-wrap img {
-            max-height: 52px;
+            max-height: 48px;
+            max-width: 100%;
+            height: auto;
             width: auto;
+            object-fit: contain;
         }
         .btn-success-wb {
             background-color: #28a745;
@@ -109,8 +112,8 @@ $csrfToken = getCsrfToken();
         <div class="card card-outline card-primary">
             <div class="card-header text-center bg-white py-4">
                 <div class="login-logo-wrap">
-                    <img src="./src/images/prayag-computer-logo.png" alt="<?= htmlspecialchars($appName, ENT_QUOTES, 'UTF-8') ?> Logo" class="img-circle elevation-1 bg-white p-1">
-                    <span class="h4 mb-0 fw-bold text-dark"><?= htmlspecialchars($appName, ENT_QUOTES, 'UTF-8') ?> <span class="text-success">Admin</span></span>
+                    <img src="../asstes/images/logo-brand.png" alt="<?= htmlspecialchars($appName, ENT_QUOTES, 'UTF-8') ?> Logo" class="bg-white p-1">
+                    <span class="h5 mb-0 fw-bold text-dark"><span class="text-success">Admin</span> Panel</span>
                 </div>
             </div>
             <div class="card-body p-4">

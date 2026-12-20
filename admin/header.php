@@ -106,8 +106,10 @@ $active_page = $active_pageInfo['active_page'] ?? null;
             float: none !important;
             line-height: .8;
             margin: 0 !important;
-            max-height: 40px;
+            max-height: 38px;
+            max-width: 100%;
             width: auto;
+            object-fit: contain;
         }
 
         /* User Panel */
@@ -275,7 +277,8 @@ $active_page = $active_pageInfo['active_page'] ?? null;
 
         .sidebar-collapse .brand-link .brand-image {
             margin: 0 !important;
-            max-height: 33px;
+            max-height: 28px;
+            max-width: 53px;
         }
 
         .sidebar-collapse .user-panel {
@@ -439,7 +442,7 @@ $active_page = $active_pageInfo['active_page'] ?? null;
 
         <aside class="main-sidebar sidebar-light-primary elevation-4">
             <a href="./" class="brand-link">
-                <img src="./src/images/prayag-computer-logo.png" alt="Logo" class="brand-image img-circle bg-white">
+                <img src="../asstes/images/logo-brand.png" alt="<?= htmlspecialchars($appName, ENT_QUOTES, 'UTF-8') ?> Logo" class="brand-image rounded bg-white px-2 py-1">
             </a>
             <div class="sidebar">
                 <div class="user-panel mt-3 pb-3 mb-3">
